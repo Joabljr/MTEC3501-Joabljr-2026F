@@ -1,0 +1,3 @@
+Concise Project Overview
+
+DoubleTake is a customizable media discovery platform inspired by MySpace, where users build personal dashboards using movies, TV shows, games, and books they've experienced. Media is added through external databases such as TMDB, and users can organize draggable media cards however they like. When multiple users add the same media, discussion features automatically unlock, helping communities emerge through shared interests rather than requiring users to create communities manually. The project explores whether personalization and shared experiences can become a new model for community discovery.

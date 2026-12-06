@@ -1,0 +1,43 @@
+Sprint Goal Recorded Before Development
+
+Sprint Goal
+
+Build and evaluate the core media-search workflow for DoubleTake.
+
+The goal is to determine whether users can search for media through an external database and add media cards to a customizable dashboard.
+
+
+Development Record:
+
+Planned
+Plain Text
+TMDB Search
+↓
+Display Results
+↓
+Add To Dashboard
+
+Researched TMDB
+Created search prototype
+Designed dashboard card structure
+
+
+Summary of Intent Versus Actual Outcome:
+Intent
+
+Create a working TMDB search and card creation workflow.
+
+Actual Outcome
+
+TMDB search functionality was researched and prototyped. Basic dashboard card concepts were developed. Additional work is needed to connect search results to persistent user profiles.
+
+
+Learning and Conclusions:
+What Was Learned
+TMDB provides a practical solution for media identification.
+External APIs reduce the need for manually maintaining media records.
+Dashboard customization will require additional planning beyond simple media tracking.
+Conclusion
+
+Using a centralized media database appears feasible and supports the project's core matching mechanic.
+

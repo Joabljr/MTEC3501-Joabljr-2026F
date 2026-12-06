@@ -1,0 +1,115 @@
+Relevant Precedents and Inspirations:
+
+Precedent Research
+Letterboxd
+
+Why?
+
+Media tracking
+User collections
+Discovery through shared interests
+
+Influence:
+
+Personal media libraries
+Goodreads
+
+Why?
+
+Book communities
+Reader discussions
+
+Influence:
+
+Media-centered discussions
+Reddit
+
+Why?
+
+Discussion structure
+Thread organization
+
+Influence:
+
+Comment systems
+Discord
+
+Why?
+
+Community formation
+Shared-interest spaces
+
+Influence:
+
+Community interaction
+
+
+Technical Feasibility Research
+React
+
+Research Topics
+
+Plain Text
+Components
+State Management
+Drag & Drop Libraries
+
+Questions
+
+Plain Text
+How should dashboard layouts be stored?
+TMDB
+
+Research Topics:
+
+Plain Text
+Search API
+Media IDs
+Rate Limits
+
+Questions
+
+Plain Text
+How will shared media records be stored?
+PostgreSQL
+
+Research Topics
+
+Plain Text
+User Tables
+Media Tables
+Relationships
+
+Questions
+
+Plain Text
+How should a user's dashboard layout be stored?
+Drag & Drop
+
+Research Topics
+
+Plain Text
+react-grid-layout
+dnd-kit
+
+Questions
+
+Plain Text
+Which library best supports customizable dashboards?
+
+
+Explanation of How Research Influenced Project Decisions:
+
+
+Example Section
+Research Influence
+
+Letterboxd demonstrated the value of media tracking and personal collections, which influenced the decision to organize DoubleTake around media cards rather than traditional forum categories.
+
+MySpace demonstrated how user-controlled profile customization creates a stronger sense of ownership, which led to the decision to build customizable dashboards instead of standard profile pages.
+
+Reddit and Discord showed how communities are typically created first and populated later. This comparison influenced DoubleTake's core concept of community discovery, where discussion spaces appear only after users have independently added the same media.
+
+TMDB research suggested that external media databases can provide consistent media records, reducing duplicates and ensuring users are connected through the same title identifiers.
+
+

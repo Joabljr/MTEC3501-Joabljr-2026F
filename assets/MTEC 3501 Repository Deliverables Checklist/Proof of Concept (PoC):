@@ -1,0 +1,13 @@
+Proof of Concept (PoC):
+
+Can personalized media spaces help users discover communities through shared interests?
+
+Features:
+
+User account system
+TMDB integration
+Add media cards to a personal dashboard
+Basic draggable/customizable layout
+Shared-media detection
+Discussion widget unlocks when two users share the same media
+Basic comments

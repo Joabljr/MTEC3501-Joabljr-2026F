@@ -1,0 +1,16 @@
+Least Viable Product — LVP
+
+Develop a platform where chat rooms are automatically created when two or more users express interest in the same piece of media, allowing them to connect and discuss shared interests.
+
+North Star Vision — NSV
+
+Create a fully customizable user experience, enabling users to personalize their pages according to their preferences. The platform will integrate multiple databases to support a wider variety of media types and generate more diverse chat rooms for users with similar interests.
+
+Proof of Concept — PoC
+
+Before the next class, I will complete and demonstrate the core functionality required for the final project, including:
+
+Integration of three media databases
+User account registration and login system
+Page customization features
+Automated chat room creation and management based on shared media interests

@@ -1,0 +1,64 @@
+North Star Vision:
+
+DoubleTake becomes a customizable social platform where communities emerge automatically from shared media experiences rather than being manually created.
+
+Users build personalized media spaces and discover connections through movies, games, books, anime, and other media they have consumed. The platform eventually supports community discovery, recommendations, collaborative spaces, events, and advanced social features.
+
+
+Least Viable Product (LVP):
+
+A complete working platform that allows users to:
+
+Create accounts
+Search and add media
+Discover users with shared interests
+Create discussions and comments
+Support multiple media categories (Movies, Games, Books)
+
+
+Proof of Concept (PoC):
+
+Can personalized media spaces help users discover communities through shared interests?
+
+Features:
+
+User account system
+TMDB integration
+Add media cards to a personal dashboard
+Basic draggable/customizable layout
+Shared-media detection
+Discussion widget unlocks when two users share the same media
+Basic comments
+
+
+Resource Plan:
+
+Software
+React
+Node.js
+Express
+PostgreSQL
+GitHub
+Zotero
+APIs
+TMDB (PoC)
+RAWG (future)
+Open Library (future)
+Design
+Figma (optional)
+PowerPoint/Google Slides
+
+
+Final Next-Step Plan:
+
+After validating the PoC, the next phase will be focused on turning DoubleTake into a complete media platform:
+
+Expand media categories beyond movies and TV
+Improve dashboard customization
+Implement recommendation features
+Add user discovery and matching
+Introduce notifications and engagement tools
+Improve discussion systems
+Conduct usability testing and refinement
+
+
